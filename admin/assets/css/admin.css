@@ -1,0 +1,116 @@
+/* Estilos específicos para a área administrativa */
+:root {
+    --purple: #6a0dad;
+    --light-purple: #9b59b6;
+    --dark-purple: #4a0072;
+    --gold: #d4af37;
+    --black: #000000;
+    --white: #ffffff;
+    --light-gold: #f8f0dd;
+}
+
+/* Ajustes para o menu lateral */
+.sidebar-brand {
+    font-size: 1.5rem;
+    padding: 1rem 0;
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sidebar-brand span {
+    color: var(--gold);
+}
+
+/* Estilização dos cards do dashboard */
+.dashboard-card {
+    transition: all 0.3s ease;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.dashboard-card .card-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: var(--purple);
+}
+
+/* Estilização das tabelas */
+.admin-table th {
+    background-color: var(--light-gold);
+    color: var(--black);
+    font-weight: 600;
+}
+
+.admin-table tr:hover {
+    background-color: rgba(106, 13, 173, 0.05);
+}
+
+/* Estilização dos formulários */
+.form-control:focus, .form-select:focus {
+    border-color: var(--purple);
+    box-shadow: 0 0 0 0.25rem rgba(106, 13, 173, 0.25);
+}
+
+.btn-purple {
+    background-color: var(--purple);
+    color: var(--white);
+    border: none;
+}
+
+.btn-purple:hover {
+    background-color: var(--dark-purple);
+    color: var(--white);
+}
+
+.btn-gold {
+    background-color: var(--gold);
+    color: var(--black);
+    border: none;
+}
+
+.btn-gold:hover {
+    background-color: #c4a030;
+    color: var(--black);
+}
+
+/* Estilização das imagens de produto */
+.product-image-preview {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+}
+
+/* Animações */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.fade-in {
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .sidebar {
+        width: 100%;
+        position: relative;
+        height: auto;
+    }
+    
+    .main-content {
+        margin-left: 0;
+    }
+    
+    .dashboard-card {
+        margin-bottom: 1rem;
+    }
+}

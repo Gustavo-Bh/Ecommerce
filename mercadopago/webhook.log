@@ -1,0 +1,786 @@
+[2025-09-17T13:57:09-03:00] Assinatura inválida para paymentId=125982890081
+[2025-09-17T13:57:09-03:00] Assinatura inválida para paymentId=125982890081
+[2025-09-17T13:57:10-03:00] Venda semcupom:10 => pending (payment 125982890081)
+[2025-09-17T13:57:10-03:00] Venda semcupom:10 => pending (payment 125982890081)
+[2025-09-17T13:57:41-03:00] Assinatura inválida para paymentId=126539784578
+[2025-09-17T13:57:41-03:00] Assinatura inválida para paymentId=126539784578
+[2025-09-17T13:57:41-03:00] Venda semcupom:11 => pending (payment 126539784578)
+[2025-09-17T13:57:41-03:00] Venda semcupom:11 => pending (payment 126539784578)
+[2025-09-17T14:01:57-03:00] Assinatura inválida para paymentId=126540198584
+[2025-09-17T14:01:57-03:00] Assinatura inválida para paymentId=126540198584
+[2025-09-17T14:01:57-03:00] Venda semcupom:13 => pending (payment 126540198584)
+[2025-09-17T14:01:57-03:00] Venda semcupom:13 => pending (payment 126540198584)
+[2025-09-17T14:05:31-03:00] Assinatura inválida para paymentId=1324793926
+[2025-09-17T14:05:31-03:00] Erro ao consultar pagamento: MP API 404: Payment not found
+[2025-09-17T14:06:29-03:00] Assinatura inválida para paymentId=126540198978
+[2025-09-17T14:06:29-03:00] Assinatura inválida para paymentId=126540198978
+[2025-09-17T14:06:29-03:00] Venda semcupom:14 => pending (payment 126540198978)
+[2025-09-17T14:06:29-03:00] Venda semcupom:14 => pending (payment 126540198978)
+[2025-09-17T14:14:47-03:00] Assinatura inválida para paymentId=125986584569
+[2025-09-17T14:14:47-03:00] Assinatura inválida para paymentId=125986584569
+[2025-09-17T14:14:47-03:00] Venda semcupom:15 => pending (payment 125986584569)
+[2025-09-17T14:14:47-03:00] Venda semcupom:15 => pending (payment 125986584569)
+[2025-09-17T14:24:04-03:00] Assinatura inválida para paymentId=125988134173
+[2025-09-17T14:24:04-03:00] Assinatura inválida para paymentId=125988134173
+[2025-09-17T14:24:05-03:00] Venda semcupom:16 => pending (payment 125988134173)
+[2025-09-17T14:24:05-03:00] Venda semcupom:16 => pending (payment 125988134173)
+[2025-09-17T14:24:46-03:00] Assinatura inválida para paymentId=125988134259
+[2025-09-17T14:24:46-03:00] Assinatura inválida para paymentId=125988134259
+[2025-09-17T14:24:46-03:00] Venda semcupom:17 => pending (payment 125988134259)
+[2025-09-17T14:24:47-03:00] Venda semcupom:17 => pending (payment 125988134259)
+[2025-09-17T14:25:49-03:00] Assinatura inválida para paymentId=125988134335
+[2025-09-17T14:25:49-03:00] Assinatura inválida para paymentId=125988134335
+[2025-09-17T14:25:49-03:00] Venda semcupom:18 => pending (payment 125988134335)
+[2025-09-17T14:25:49-03:00] Venda semcupom:18 => pending (payment 125988134335)
+[2025-09-17T14:30:44-03:00] Assinatura inválida para paymentId=125982890081
+[2025-09-17T14:30:44-03:00] Assinatura inválida para paymentId=125982890081
+[2025-09-17T14:30:44-03:00] Venda semcupom:10 => cancelled (payment 125982890081)
+[2025-09-17T14:30:44-03:00] Venda semcupom:10 => cancelled (payment 125982890081)
+[2025-09-17T14:31:30-03:00] Assinatura inválida para paymentId=126539784578
+[2025-09-17T14:31:30-03:00] Assinatura inválida para paymentId=126539784578
+[2025-09-17T14:31:31-03:00] Venda semcupom:11 => cancelled (payment 126539784578)
+[2025-09-17T14:31:31-03:00] Venda semcupom:11 => cancelled (payment 126539784578)
+[2025-09-17T14:33:58-03:00] Assinatura inválida para paymentId=126543334824
+[2025-09-17T14:33:58-03:00] Assinatura inválida para paymentId=126543334824
+[2025-09-17T14:33:58-03:00] Venda semcupom:19 => pending (payment 126543334824)
+[2025-09-17T14:33:59-03:00] Venda semcupom:19 => pending (payment 126543334824)
+[2025-09-17T14:35:34-03:00] Assinatura inválida para paymentId=125987206015
+[2025-09-17T14:35:34-03:00] Assinatura inválida para paymentId=125987206015
+[2025-09-17T14:35:34-03:00] Venda semcupom:20 => pending (payment 125987206015)
+[2025-09-17T14:35:34-03:00] Venda semcupom:20 => pending (payment 125987206015)
+[2025-09-17T14:36:54-03:00] Assinatura inválida para paymentId=125987889573
+[2025-09-17T14:36:54-03:00] Assinatura inválida para paymentId=125987889573
+[2025-09-17T14:36:55-03:00] Venda semcupom:21 => pending (payment 125987889573)
+[2025-09-17T14:36:55-03:00] Venda semcupom:21 => pending (payment 125987889573)
+[2025-09-17T14:37:09-03:00] Assinatura inválida para paymentId=126540198584
+[2025-09-17T14:37:09-03:00] Assinatura inválida para paymentId=126540198584
+[2025-09-17T14:37:09-03:00] Venda semcupom:13 => cancelled (payment 126540198584)
+[2025-09-17T14:37:09-03:00] Venda semcupom:13 => cancelled (payment 126540198584)
+[2025-09-17T14:40:40-03:00] Assinatura inválida para paymentId=126540198978
+[2025-09-17T14:40:41-03:00] Assinatura inválida para paymentId=126540198978
+[2025-09-17T14:40:41-03:00] Venda semcupom:14 => cancelled (payment 126540198978)
+[2025-09-17T14:40:41-03:00] Venda semcupom:14 => cancelled (payment 126540198978)
+[2025-09-17T14:45:32-03:00] Assinatura inválida para paymentId=125986584569
+[2025-09-17T14:45:33-03:00] Assinatura inválida para paymentId=125986584569
+[2025-09-17T14:45:33-03:00] Venda semcupom:15 => cancelled (payment 125986584569)
+[2025-09-17T14:45:33-03:00] Venda semcupom:15 => cancelled (payment 125986584569)
+[2025-09-17T14:45:38-03:00] Assinatura inválida para paymentId=125986584569
+[2025-09-17T14:45:39-03:00] Assinatura inválida para paymentId=125986584569
+[2025-09-17T14:45:39-03:00] Venda semcupom:15 => cancelled (payment 125986584569)
+[2025-09-17T14:45:39-03:00] Venda semcupom:15 => cancelled (payment 125986584569)
+[2025-09-17T15:00:47-03:00] Assinatura inválida para paymentId=125988134259
+[2025-09-17T15:00:47-03:00] Assinatura inválida para paymentId=125988134259
+[2025-09-17T15:00:47-03:00] Venda semcupom:17 => cancelled (payment 125988134259)
+[2025-09-17T15:00:47-03:00] Venda semcupom:17 => cancelled (payment 125988134259)
+[2025-09-17T15:00:56-03:00] Assinatura inválida para paymentId=125988134335
+[2025-09-17T15:00:56-03:00] Assinatura inválida para paymentId=125988134335
+[2025-09-17T15:00:56-03:00] Venda semcupom:18 => cancelled (payment 125988134335)
+[2025-09-17T15:00:56-03:00] Venda semcupom:18 => cancelled (payment 125988134335)
+[2025-09-17T15:01:36-03:00] Assinatura inválida para paymentId=125988134173
+[2025-09-17T15:01:36-03:00] Assinatura inválida para paymentId=125988134173
+[2025-09-17T15:01:36-03:00] Venda semcupom:16 => cancelled (payment 125988134173)
+[2025-09-17T15:01:36-03:00] Venda semcupom:16 => cancelled (payment 125988134173)
+[2025-09-17T15:03:25-03:00] Assinatura inválida para paymentId=125992026263
+[2025-09-17T15:03:25-03:00] Assinatura inválida para paymentId=125992026263
+[2025-09-17T15:03:25-03:00] Venda semcupom:29 => pending (payment 125992026263)
+[2025-09-17T15:03:25-03:00] Venda semcupom:29 => pending (payment 125992026263)
+[2025-09-17T15:04:02-03:00] Assinatura inválida para paymentId=125992076299
+[2025-09-17T15:04:02-03:00] Assinatura inválida para paymentId=125992076299
+[2025-09-17T15:04:02-03:00] Venda semcupom:30 => pending (payment 125992076299)
+[2025-09-17T15:04:02-03:00] Venda semcupom:30 => pending (payment 125992076299)
+[2025-09-17T15:05:56-03:00] Assinatura inválida para paymentId=126543334824
+[2025-09-17T15:05:57-03:00] Assinatura inválida para paymentId=126543334824
+[2025-09-17T15:05:57-03:00] Venda semcupom:19 => cancelled (payment 126543334824)
+[2025-09-17T15:05:57-03:00] Venda semcupom:19 => cancelled (payment 126543334824)
+[2025-09-17T15:10:43-03:00] Assinatura inválida para paymentId=125987206015
+[2025-09-17T15:10:43-03:00] Assinatura inválida para paymentId=125987206015
+[2025-09-17T15:10:43-03:00] Venda semcupom:20 => cancelled (payment 125987206015)
+[2025-09-17T15:10:43-03:00] Venda semcupom:20 => cancelled (payment 125987206015)
+[2025-09-17T15:10:47-03:00] Assinatura inválida para paymentId=125987889573
+[2025-09-17T15:10:47-03:00] Assinatura inválida para paymentId=125987889573
+[2025-09-17T15:10:47-03:00] Venda semcupom:21 => cancelled (payment 125987889573)
+[2025-09-17T15:10:48-03:00] Venda semcupom:21 => cancelled (payment 125987889573)
+[2025-09-17T15:12:17-03:00] Assinatura inválida para paymentId=126546315578
+[2025-09-17T15:12:17-03:00] Assinatura inválida para paymentId=126546315578
+[2025-09-17T15:12:17-03:00] Venda semcupom:31 => pending (payment 126546315578)
+[2025-09-17T15:12:17-03:00] Venda semcupom:31 => pending (payment 126546315578)
+[2025-09-17T15:15:08-03:00] Assinatura inválida para paymentId=125992330989
+[2025-09-17T15:15:08-03:00] Assinatura inválida para paymentId=125992330989
+[2025-09-17T15:15:08-03:00] Venda semcupom:34 => pending (payment 125992330989)
+[2025-09-17T15:15:08-03:00] Venda semcupom:34 => pending (payment 125992330989)
+[2025-09-17T15:17:13-03:00] Assinatura inválida para paymentId=125992309181
+[2025-09-17T15:17:13-03:00] Assinatura inválida para paymentId=125992309181
+[2025-09-17T15:17:14-03:00] Venda semcupom:35 => approved (payment 125992309181)
+[2025-09-17T15:17:14-03:00] Venda semcupom:35 => approved (payment 125992309181)
+[2025-09-17T15:35:41-03:00] Assinatura inválida para paymentId=125992026263
+[2025-09-17T15:35:41-03:00] Assinatura inválida para paymentId=125992026263
+[2025-09-17T15:35:41-03:00] Venda semcupom:29 => cancelled (payment 125992026263)
+[2025-09-17T15:35:42-03:00] Venda semcupom:29 => cancelled (payment 125992026263)
+[2025-09-17T15:40:51-03:00] Assinatura inválida para paymentId=125992076299
+[2025-09-17T15:40:51-03:00] Assinatura inválida para paymentId=125992076299
+[2025-09-17T15:40:51-03:00] Venda semcupom:30 => cancelled (payment 125992076299)
+[2025-09-17T15:40:51-03:00] Venda semcupom:30 => cancelled (payment 125992076299)
+[2025-09-17T15:47:39-03:00] Assinatura inválida para paymentId=126546315578
+[2025-09-17T15:47:39-03:00] Assinatura inválida para paymentId=126546315578
+[2025-09-17T15:47:39-03:00] Venda semcupom:31 => cancelled (payment 126546315578)
+[2025-09-17T15:47:39-03:00] Venda semcupom:31 => cancelled (payment 126546315578)
+[2025-09-17T15:51:51-03:00] Assinatura inválida para paymentId=125992330989
+[2025-09-17T15:51:51-03:00] Assinatura inválida para paymentId=125992330989
+[2025-09-17T15:51:51-03:00] Venda semcupom:34 => cancelled (payment 125992330989)
+[2025-09-17T15:51:51-03:00] Venda semcupom:34 => cancelled (payment 125992330989)
+2026-01-16T16:40:16-03:00 RAW={"resource":"141651229335","topic":"payment"}
+2026-01-16T16:40:16-03:00 paymentId=141651229335
+2026-01-16T16:40:16-03:00 RAW={"action":"payment.created","api_version":"v1","data":{"id":"141651229335"},"date_created":"2026-01-16T19:40:15Z","id":128260699810,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-16T16:40:16-03:00 paymentId=141651229335
+2026-01-16T16:47:23-03:00 RAW={"action":"payment.created","api_version":"v1","data":{"id":"142320374458"},"date_created":"2026-01-16T19:47:22Z","id":128150736521,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-16T16:47:23-03:00 paymentId=142320374458
+2026-01-16T16:47:23-03:00 RAW={"resource":"142320374458","topic":"payment"}
+2026-01-16T16:47:23-03:00 paymentId=142320374458
+2026-01-16T16:47:58-03:00 RAW={"action":"payment.updated","api_version":"v1","data":{"id":"142320374458"},"date_created":"2026-01-16T19:47:22Z","id":128261086102,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-16T16:47:58-03:00 paymentId=142320374458
+2026-01-16T16:47:58-03:00 RAW={"resource":"142320374458","topic":"payment"}
+2026-01-16T16:47:58-03:00 paymentId=142320374458
+2026-01-16T17:05:16-03:00 RAW={"resource":"142317036768","topic":"payment"}
+2026-01-16T17:05:16-03:00 paymentId=142317036768
+2026-01-16T17:05:16-03:00 RAW={"action":"payment.updated","api_version":"v1","data":{"id":"142317036768"},"date_created":"2026-01-16T19:29:39Z","id":128151258461,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-16T17:05:16-03:00 paymentId=142317036768
+2026-01-16T17:05:17-03:00 RAW={"resource":"142317037060","topic":"payment"}
+2026-01-16T17:05:17-03:00 paymentId=142317037060
+2026-01-16T17:05:17-03:00 RAW={"action":"payment.updated","api_version":"v1","data":{"id":"142317037060"},"date_created":"2026-01-16T19:33:22Z","id":128261538644,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-16T17:05:17-03:00 paymentId=142317037060
+2026-01-16T17:05:21-03:00 RAW={"action":"payment.updated","api_version":"v1","data":{"id":"142317037060"},"date_created":"2026-01-16T19:33:22Z","id":128261564056,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-16T17:05:21-03:00 paymentId=142317037060
+2026-01-16T17:05:21-03:00 RAW={"resource":"142317037060","topic":"payment"}
+2026-01-16T17:05:21-03:00 paymentId=142317037060
+2026-01-16T17:05:23-03:00 RAW={"action":"payment.updated","api_version":"v1","data":{"id":"142317036768"},"date_created":"2026-01-16T19:29:39Z","id":128261566062,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-16T17:05:23-03:00 paymentId=142317036768
+2026-01-16T17:05:23-03:00 RAW={"resource":"142317036768","topic":"payment"}
+2026-01-16T17:05:23-03:00 paymentId=142317036768
+2026-01-16T17:10:28-03:00 RAW={"action":"payment.updated","api_version":"v1","data":{"id":"142316429444"},"date_created":"2026-01-16T19:34:01Z","id":128151412731,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-16T17:10:28-03:00 paymentId=142316429444
+2026-01-16T17:10:28-03:00 RAW={"resource":"142316429444","topic":"payment"}
+2026-01-16T17:10:28-03:00 paymentId=142316429444
+2026-01-16T17:16:07-03:00 RAW={"action":"payment.updated","api_version":"v1","data":{"id":"141651229335"},"date_created":"2026-01-16T19:40:15Z","id":128151555443,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-16T17:16:07-03:00 paymentId=141651229335
+2026-01-16T17:16:08-03:00 RAW={"resource":"141651229335","topic":"payment"}
+2026-01-16T17:16:08-03:00 paymentId=141651229335
+2026-01-16T17:16:15-03:00 RAW={"resource":"141651229335","topic":"payment"}
+2026-01-16T17:16:15-03:00 paymentId=141651229335
+2026-01-16T17:16:15-03:00 RAW={"action":"payment.updated","api_version":"v1","data":{"id":"141651229335"},"date_created":"2026-01-16T19:40:15Z","id":128261860632,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-16T17:16:15-03:00 paymentId=141651229335
+2026-01-19T08:20:58-03:00 RAW={"action":"payment.created","api_version":"v1","data":{"id":"141962811393"},"date_created":"2026-01-19T11:20:57Z","id":128334314006,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-19T08:20:58-03:00 paymentId=141962811393
+2026-01-19T08:20:58-03:00 RAW={"resource":"141962811393","topic":"payment"}
+2026-01-19T08:20:58-03:00 paymentId=141962811393
+2026-01-19T08:40:15-03:00 RAW={"action":"payment.created","api_version":"v1","data":{"id":"142632248648"},"date_created":"2026-01-19T11:40:14Z","id":128223689013,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-19T08:40:15-03:00 paymentId=142632248648
+2026-01-19T08:40:15-03:00 RAW={"resource":"142632248648","topic":"payment"}
+2026-01-19T08:40:15-03:00 paymentId=142632248648
+2026-01-19T08:51:17-03:00 RAW={"action":"payment.created","api_version":"v1","data":{"id":"142633846936"},"date_created":"2026-01-19T11:51:16Z","id":128223938001,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-19T08:51:17-03:00 paymentId=142633846936
+2026-01-19T08:51:17-03:00 RAW={"resource":"142633846936","topic":"payment"}
+2026-01-19T08:51:17-03:00 paymentId=142633846936
+2026-01-19T08:51:33-03:00 RAW={"resource":"142633846936","topic":"payment"}
+2026-01-19T08:51:33-03:00 paymentId=142633846936
+2026-01-19T08:51:33-03:00 RAW={"action":"payment.updated","api_version":"v1","data":{"id":"142633846936"},"date_created":"2026-01-19T11:51:16Z","id":128334806206,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-19T08:51:33-03:00 paymentId=142633846936
+2026-01-19T08:57:30-03:00 RAW={"resource":"141962811393","topic":"payment"}
+2026-01-19T08:57:30-03:00 paymentId=141962811393
+2026-01-19T08:57:30-03:00 RAW={"action":"payment.updated","api_version":"v1","data":{"id":"141962811393"},"date_created":"2026-01-19T11:20:57Z","id":128334853734,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-19T08:57:30-03:00 paymentId=141962811393
+2026-01-19T09:15:46-03:00 RAW={"resource":"142632248648","topic":"payment"}
+2026-01-19T09:15:46-03:00 paymentId=142632248648
+2026-01-19T09:15:46-03:00 RAW={"action":"payment.updated","api_version":"v1","data":{"id":"142632248648"},"date_created":"2026-01-19T11:40:14Z","id":128335169782,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-19T09:15:46-03:00 paymentId=142632248648
+2026-01-19T09:15:46-03:00 RAW={"resource":"142632248648","topic":"payment"}
+2026-01-19T09:15:46-03:00 paymentId=142632248648
+2026-01-19T09:15:46-03:00 RAW={"action":"payment.updated","api_version":"v1","data":{"id":"142632248648"},"date_created":"2026-01-19T11:40:14Z","id":128224267875,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-19T09:15:46-03:00 paymentId=142632248648
+2026-01-19T09:28:30-03:00 RAW={"resource":"141969622555","topic":"payment"}
+2026-01-19T09:28:30-03:00 paymentId=141969622555
+2026-01-19T09:28:30-03:00 RAW={"action":"payment.created","api_version":"v1","data":{"id":"141969622555"},"date_created":"2026-01-19T12:28:29Z","id":128335345262,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-19T09:28:30-03:00 paymentId=141969622555
+2026-01-19T09:28:51-03:00 RAW={"resource":"141969622555","topic":"payment"}
+2026-01-19T09:28:51-03:00 paymentId=141969622555
+2026-01-19T09:28:51-03:00 RAW={"action":"payment.updated","api_version":"v1","data":{"id":"141969622555"},"date_created":"2026-01-19T12:28:29Z","id":128335403430,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-19T09:28:51-03:00 paymentId=141969622555
+2026-01-19T09:28:51-03:00 RAW={"resource":"141969622555","topic":"payment"}
+2026-01-19T09:28:51-03:00 paymentId=141969622555
+2026-01-19T09:28:51-03:00 RAW={"action":"payment.updated","api_version":"v1","data":{"id":"141969622555"},"date_created":"2026-01-19T12:28:29Z","id":128335397700,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-19T09:28:51-03:00 paymentId=141969622555
+2026-01-19T09:35:46-03:00 RAW={"resource":"142632248648","topic":"payment"}
+2026-01-19T09:35:46-03:00 paymentId=142632248648
+2026-01-19T09:35:53-03:00 RAW={"action":"payment.updated","api_version":"v1","data":{"id":"142632248648"},"date_created":"2026-01-19T11:40:14Z","id":128224666489,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-19T09:35:53-03:00 paymentId=142632248648
+2026-01-19T09:45:59-03:00 RAW={"resource":"141969622555","topic":"payment"}
+2026-01-19T09:45:59-03:00 paymentId=141969622555
+2026-01-19T09:45:59-03:00 RAW={"action":"payment.updated","api_version":"v1","data":{"id":"141969622555"},"date_created":"2026-01-19T12:28:29Z","id":128335749206,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-19T09:45:59-03:00 paymentId=141969622555
+2026-01-22T11:03:50-03:00 HIT method=POST GET={"id":"143063469892","topic":"payment"}
+2026-01-22T11:03:50-03:00 RAW={"resource":"143063469892","topic":"payment"}
+2026-01-22T11:03:50-03:00 paymentId=143063469892
+2026-01-22T11:03:50-03:00 ERROR: access token missing
+2026-01-22T11:03:50-03:00 HIT method=POST GET={"data_id":"143063469892","type":"payment"}
+2026-01-22T11:03:50-03:00 RAW={"action":"payment.created","api_version":"v1","data":{"id":"143063469892"},"date_created":"2026-01-22T14:03:49Z","id":128312478533,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-22T11:03:50-03:00 paymentId=143063469892
+2026-01-22T11:03:50-03:00 ERROR: access token missing
+2026-01-22T11:03:59-03:00 HIT method=POST GET={"data_id":"143063469892","type":"payment"}
+2026-01-22T11:03:59-03:00 RAW={"action":"payment.updated","api_version":"v1","data":{"id":"143063469892"},"date_created":"2026-01-22T14:03:49Z","id":128312477493,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-22T11:03:59-03:00 paymentId=143063469892
+2026-01-22T11:03:59-03:00 ERROR: access token missing
+2026-01-22T11:04:00-03:00 HIT method=POST GET={"id":"143063469892","topic":"payment"}
+2026-01-22T11:04:00-03:00 RAW={"resource":"143063469892","topic":"payment"}
+2026-01-22T11:04:00-03:00 paymentId=143063469892
+2026-01-22T11:04:00-03:00 ERROR: access token missing
+2026-01-22T11:05:18-03:00 HIT method=POST GET={"id":"142389328065","topic":"payment"}
+2026-01-22T11:05:18-03:00 RAW={"resource":"142389328065","topic":"payment"}
+2026-01-22T11:05:18-03:00 paymentId=142389328065
+2026-01-22T11:05:18-03:00 ERROR: access token missing
+2026-01-22T11:05:18-03:00 HIT method=POST GET={"data_id":"142389328065","type":"payment"}
+2026-01-22T11:05:18-03:00 RAW={"action":"payment.updated","api_version":"v1","data":{"id":"142389328065"},"date_created":"2026-01-22T13:42:15Z","id":128424058812,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-22T11:05:18-03:00 paymentId=142389328065
+2026-01-22T11:05:18-03:00 ERROR: access token missing
+2026-01-22T11:15:30-03:00 HIT method=POST GET={"data_id":"143062765940","type":"payment"}
+2026-01-22T11:15:30-03:00 RAW={"action":"payment.updated","api_version":"v1","data":{"id":"143062765940"},"date_created":"2026-01-22T13:58:39Z","id":128424203836,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-22T11:15:30-03:00 paymentId=143062765940
+2026-01-22T11:15:30-03:00 ERROR: access token missing
+2026-01-22T11:15:35-03:00 HIT method=POST GET={"id":"143062765940","topic":"payment"}
+2026-01-22T11:15:35-03:00 RAW={"resource":"143062765940","topic":"payment"}
+2026-01-22T11:15:35-03:00 paymentId=143062765940
+2026-01-22T11:15:35-03:00 ERROR: access token missing
+2026-01-22T11:15:36-03:00 HIT method=POST GET={"id":"142393310375","topic":"payment"}
+2026-01-22T11:15:36-03:00 RAW={"resource":"142393310375","topic":"payment"}
+2026-01-22T11:15:36-03:00 paymentId=142393310375
+2026-01-22T11:15:36-03:00 ERROR: access token missing
+2026-01-22T11:16:09-03:00 HIT method=POST GET={"data_id":"142393310375","type":"payment"}
+2026-01-22T11:16:09-03:00 RAW={"action":"payment.updated","api_version":"v1","data":{"id":"142393310375"},"date_created":"2026-01-22T13:56:09Z","id":128424296866,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-22T11:16:09-03:00 paymentId=142393310375
+2026-01-22T11:16:09-03:00 ERROR: access token missing
+2026-01-22T11:56:29-03:00 HIT method=POST GET={"data_id":"143073836166","type":"payment"}
+2026-01-22T11:56:29-03:00 RAW={"action":"payment.created","api_version":"v1","data":{"id":"143073836166"},"date_created":"2026-01-22T14:56:28Z","id":128313662325,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-22T11:56:29-03:00 paymentId=143073836166
+2026-01-22T11:56:29-03:00 ERROR: access token missing
+2026-01-22T11:56:29-03:00 HIT method=POST GET={"id":"143073836166","topic":"payment"}
+2026-01-22T11:56:29-03:00 RAW={"resource":"143073836166","topic":"payment"}
+2026-01-22T11:56:29-03:00 paymentId=143073836166
+2026-01-22T11:56:29-03:00 ERROR: access token missing
+2026-01-22T11:58:01-03:00 HIT method=POST GET={"data_id":"143073836166","type":"payment"}
+2026-01-22T11:58:01-03:00 RAW={"action":"payment.updated","api_version":"v1","data":{"id":"143073836166"},"date_created":"2026-01-22T14:56:28Z","id":128425221950,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-22T11:58:01-03:00 paymentId=143073836166
+2026-01-22T11:58:01-03:00 ERROR: access token missing
+2026-01-22T11:58:02-03:00 HIT method=POST GET={"id":"143073836166","topic":"payment"}
+2026-01-22T11:58:02-03:00 RAW={"resource":"143073836166","topic":"payment"}
+2026-01-22T11:58:02-03:00 paymentId=143073836166
+2026-01-22T11:58:02-03:00 ERROR: access token missing
+2026-01-22T11:58:53-03:00 HIT method=POST GET={"data_id":"142399457711","type":"payment"}
+2026-01-22T11:58:53-03:00 RAW={"action":"payment.created","api_version":"v1","data":{"id":"142399457711"},"date_created":"2026-01-22T14:58:52Z","id":128313637321,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-22T11:58:53-03:00 paymentId=142399457711
+2026-01-22T11:58:53-03:00 ERROR: access token missing
+2026-01-22T11:58:53-03:00 HIT method=POST GET={"id":"142399457711","topic":"payment"}
+2026-01-22T11:58:53-03:00 RAW={"resource":"142399457711","topic":"payment"}
+2026-01-22T11:58:53-03:00 paymentId=142399457711
+2026-01-22T11:58:53-03:00 ERROR: access token missing
+2026-01-22T12:30:34-03:00 HIT method=POST GET={"data_id":"142399457711","type":"payment"}
+2026-01-22T12:30:34-03:00 RAW={"action":"payment.updated","api_version":"v1","data":{"id":"142399457711"},"date_created":"2026-01-22T14:58:52Z","id":128426114874,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-22T12:30:34-03:00 paymentId=142399457711
+2026-01-22T12:30:34-03:00 ERROR: access token missing
+2026-01-22T12:30:34-03:00 HIT method=POST GET={"id":"142399457711","topic":"payment"}
+2026-01-22T12:30:34-03:00 RAW={"resource":"142399457711","topic":"payment"}
+2026-01-22T12:30:34-03:00 paymentId=142399457711
+2026-01-22T12:30:34-03:00 ERROR: access token missing
+2026-01-22T13:26:25-03:00 HIT method=POST GET={"id":"142412027791","topic":"payment"}
+2026-01-22T13:26:25-03:00 RAW={"resource":"142412027791","topic":"payment"}
+2026-01-22T13:26:25-03:00 paymentId=142412027791
+2026-01-22T13:26:25-03:00 ERROR: access token missing
+2026-01-22T13:26:25-03:00 HIT method=POST GET={"data_id":"142412027791","type":"payment"}
+2026-01-22T13:26:25-03:00 RAW={"action":"payment.created","api_version":"v1","data":{"id":"142412027791"},"date_created":"2026-01-22T16:26:24Z","id":128316016053,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-22T13:26:25-03:00 paymentId=142412027791
+2026-01-22T13:26:25-03:00 ERROR: access token missing
+2026-01-22T13:27:07-03:00 HIT method=POST GET={"data_id":"142412027791","type":"payment"}
+2026-01-22T13:27:07-03:00 RAW={"action":"payment.updated","api_version":"v1","data":{"id":"142412027791"},"date_created":"2026-01-22T16:26:24Z","id":128316034163,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-22T13:27:07-03:00 paymentId=142412027791
+2026-01-22T13:27:07-03:00 ERROR: access token missing
+2026-01-22T13:27:07-03:00 HIT method=POST GET={"id":"142412027791","topic":"payment"}
+2026-01-22T13:27:07-03:00 RAW={"resource":"142412027791","topic":"payment"}
+2026-01-22T13:27:07-03:00 paymentId=142412027791
+2026-01-22T13:27:07-03:00 ERROR: access token missing
+2026-01-22T14:30:13-03:00 HIT method=POST GET={"data_id":"142421570157","type":"payment"}
+2026-01-22T14:30:13-03:00 RAW={"action":"payment.created","api_version":"v1","data":{"id":"142421570157"},"date_created":"2026-01-22T17:30:12Z","id":128317479989,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-22T14:30:13-03:00 paymentId=142421570157
+2026-01-22T14:30:13-03:00 ERROR: access token missing
+2026-01-22T14:30:14-03:00 HIT method=POST GET={"id":"142421570157","topic":"payment"}
+2026-01-22T14:30:14-03:00 RAW={"resource":"142421570157","topic":"payment"}
+2026-01-22T14:30:14-03:00 paymentId=142421570157
+2026-01-22T14:30:14-03:00 ERROR: access token missing
+2026-01-22T14:30:26-03:00 HIT method=POST GET={"data_id":"142421570157","type":"payment"}
+2026-01-22T14:30:26-03:00 RAW={"action":"payment.updated","api_version":"v1","data":{"id":"142421570157"},"date_created":"2026-01-22T17:30:12Z","id":128429157270,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-22T14:30:26-03:00 paymentId=142421570157
+2026-01-22T14:30:26-03:00 ERROR: access token missing
+2026-01-22T14:30:26-03:00 HIT method=POST GET={"id":"142421570157","topic":"payment"}
+2026-01-22T14:30:26-03:00 RAW={"resource":"142421570157","topic":"payment"}
+2026-01-22T14:30:26-03:00 paymentId=142421570157
+2026-01-22T14:30:26-03:00 ERROR: access token missing
+2026-01-22T14:30:30-03:00 HIT method=POST GET={"data_id":"142421570157","type":"payment"}
+2026-01-22T14:30:30-03:00 RAW={"action":"payment.updated","api_version":"v1","data":{"id":"142421570157"},"date_created":"2026-01-22T17:30:12Z","id":128317582797,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-22T14:30:30-03:00 paymentId=142421570157
+2026-01-22T14:30:30-03:00 ERROR: access token missing
+2026-01-22T14:30:31-03:00 HIT method=POST GET={"id":"142421570157","topic":"payment"}
+2026-01-22T14:30:31-03:00 RAW={"resource":"142421570157","topic":"payment"}
+2026-01-22T14:30:31-03:00 paymentId=142421570157
+2026-01-22T14:30:31-03:00 ERROR: access token missing
+2026-01-22T15:34:37-03:00 HIT method=POST GET={"data_id":"142427340861","type":"payment"}
+2026-01-22T15:34:37-03:00 RAW={"action":"payment.created","api_version":"v1","data":{"id":"142427340861"},"date_created":"2026-01-22T18:34:36Z","id":128319095543,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-22T15:34:37-03:00 paymentId=142427340861
+2026-01-22T15:34:37-03:00 ERROR: access token missing
+2026-01-22T15:34:37-03:00 HIT method=POST GET={"id":"142427340861","topic":"payment"}
+2026-01-22T15:34:37-03:00 RAW={"resource":"142427340861","topic":"payment"}
+2026-01-22T15:34:37-03:00 paymentId=142427340861
+2026-01-22T15:34:37-03:00 ERROR: access token missing
+2026-01-22T15:35:00-03:00 HIT method=POST GET={"data_id":"142427340861","type":"payment"}
+2026-01-22T15:35:00-03:00 RAW={"action":"payment.updated","api_version":"v1","data":{"id":"142427340861"},"date_created":"2026-01-22T18:34:36Z","id":128430780774,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-22T15:35:00-03:00 paymentId=142427340861
+2026-01-22T15:35:00-03:00 ERROR: access token missing
+2026-01-22T15:35:00-03:00 HIT method=POST GET={"id":"142427340861","topic":"payment"}
+2026-01-22T15:35:00-03:00 RAW={"resource":"142427340861","topic":"payment"}
+2026-01-22T15:35:00-03:00 paymentId=142427340861
+2026-01-22T15:35:00-03:00 ERROR: access token missing
+2026-01-22T15:35:03-03:00 HIT method=POST GET={"data_id":"142427340861","type":"payment"}
+2026-01-22T15:35:03-03:00 RAW={"action":"payment.updated","api_version":"v1","data":{"id":"142427340861"},"date_created":"2026-01-22T18:34:36Z","id":128430743708,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-22T15:35:03-03:00 paymentId=142427340861
+2026-01-22T15:35:03-03:00 ERROR: access token missing
+2026-01-22T15:35:03-03:00 HIT method=POST GET={"id":"142427340861","topic":"payment"}
+2026-01-22T15:35:03-03:00 RAW={"resource":"142427340861","topic":"payment"}
+2026-01-22T15:35:03-03:00 paymentId=142427340861
+2026-01-22T15:35:03-03:00 ERROR: access token missing
+2026-01-22T15:41:04-03:00 HIT method=POST GET={"id":"143098859794","topic":"payment"}
+2026-01-22T15:41:04-03:00 RAW={"resource":"143098859794","topic":"payment"}
+2026-01-22T15:41:04-03:00 paymentId=143098859794
+2026-01-22T15:41:04-03:00 ERROR: access token missing
+2026-01-22T15:41:04-03:00 HIT method=POST GET={"data_id":"143098859794","type":"payment"}
+2026-01-22T15:41:04-03:00 RAW={"action":"payment.created","api_version":"v1","data":{"id":"143098859794"},"date_created":"2026-01-22T18:41:03Z","id":128319330549,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-22T15:41:04-03:00 paymentId=143098859794
+2026-01-22T15:41:04-03:00 ERROR: access token missing
+2026-01-22T15:41:21-03:00 HIT method=POST GET={"id":"143098859794","topic":"payment"}
+2026-01-22T15:41:21-03:00 RAW={"resource":"143098859794","topic":"payment"}
+2026-01-22T15:41:21-03:00 paymentId=143098859794
+2026-01-22T15:41:21-03:00 ERROR: access token missing
+2026-01-22T15:41:21-03:00 HIT method=POST GET={"data_id":"143098859794","type":"payment"}
+2026-01-22T15:41:21-03:00 RAW={"action":"payment.updated","api_version":"v1","data":{"id":"143098859794"},"date_created":"2026-01-22T18:41:03Z","id":128319341161,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-22T15:41:21-03:00 paymentId=143098859794
+2026-01-22T15:41:21-03:00 ERROR: access token missing
+2026-01-22T15:50:31-03:00 HIT method=POST GET={"data_id":"143100790968","type":"payment"}
+2026-01-22T15:50:31-03:00 RAW={"action":"payment.created","api_version":"v1","data":{"id":"143100790968"},"date_created":"2026-01-22T18:50:30Z","id":128431105226,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-22T15:50:31-03:00 paymentId=143100790968
+2026-01-22T15:50:31-03:00 ERROR: access token missing
+2026-01-22T15:50:31-03:00 HIT method=POST GET={"id":"143100790968","topic":"payment"}
+2026-01-22T15:50:31-03:00 RAW={"resource":"143100790968","topic":"payment"}
+2026-01-22T15:50:31-03:00 paymentId=143100790968
+2026-01-22T15:50:31-03:00 ERROR: access token missing
+2026-01-22T15:50:48-03:00 HIT method=POST GET={"data_id":"143100790968","type":"payment"}
+2026-01-22T15:50:48-03:00 RAW={"action":"payment.updated","api_version":"v1","data":{"id":"143100790968"},"date_created":"2026-01-22T18:50:30Z","id":128431157480,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-22T15:50:48-03:00 paymentId=143100790968
+2026-01-22T15:50:48-03:00 ERROR: access token missing
+2026-01-22T15:50:48-03:00 HIT method=POST GET={"id":"143100790968","topic":"payment"}
+2026-01-22T15:50:48-03:00 RAW={"resource":"143100790968","topic":"payment"}
+2026-01-22T15:50:48-03:00 paymentId=143100790968
+2026-01-22T15:50:48-03:00 ERROR: access token missing
+2026-01-22T15:52:03-03:00 HIT method=POST GET={"data_id":"143101060904","type":"payment"}
+2026-01-22T15:52:03-03:00 RAW={"action":"payment.created","api_version":"v1","data":{"id":"143101060904"},"date_created":"2026-01-22T18:52:02Z","id":128431105798,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-22T15:52:03-03:00 paymentId=143101060904
+2026-01-22T15:52:03-03:00 ERROR: access token missing
+2026-01-22T15:52:03-03:00 HIT method=POST GET={"id":"143101060904","topic":"payment"}
+2026-01-22T15:52:03-03:00 RAW={"resource":"143101060904","topic":"payment"}
+2026-01-22T15:52:03-03:00 paymentId=143101060904
+2026-01-22T15:52:03-03:00 ERROR: access token missing
+2026-01-22T15:52:19-03:00 HIT method=POST GET={"data_id":"143101060904","type":"payment"}
+2026-01-22T15:52:19-03:00 RAW={"action":"payment.updated","api_version":"v1","data":{"id":"143101060904"},"date_created":"2026-01-22T18:52:02Z","id":128431183962,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-22T15:52:19-03:00 paymentId=143101060904
+2026-01-22T15:52:19-03:00 ERROR: access token missing
+2026-01-22T15:52:20-03:00 HIT method=POST GET={"id":"143101060904","topic":"payment"}
+2026-01-22T15:52:20-03:00 RAW={"resource":"143101060904","topic":"payment"}
+2026-01-22T15:52:20-03:00 paymentId=143101060904
+2026-01-22T15:52:20-03:00 ERROR: access token missing
+2026-01-23T10:15:44-03:00 HIT method=POST GET={"data_id":"143197938362","type":"payment"}
+2026-01-23T10:15:44-03:00 RAW={"action":"payment.created","api_version":"v1","data":{"id":"143197938362"},"date_created":"2026-01-23T13:15:44Z","id":128452368150,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-23T10:15:44-03:00 paymentId=143197938362
+2026-01-23T10:15:44-03:00 ERROR: access token missing
+2026-01-23T10:15:44-03:00 HIT method=POST GET={"id":"143197938362","topic":"payment"}
+2026-01-23T10:15:44-03:00 RAW={"resource":"143197938362","topic":"payment"}
+2026-01-23T10:15:44-03:00 paymentId=143197938362
+2026-01-23T10:15:44-03:00 ERROR: access token missing
+2026-01-23T10:24:24-03:00 HIT method=POST GET={"id":"143197629342","topic":"payment"}
+2026-01-23T10:24:24-03:00 RAW={"resource":"143197629342","topic":"payment"}
+2026-01-23T10:24:24-03:00 paymentId=143197629342
+2026-01-23T10:24:24-03:00 ERROR: access token missing
+2026-01-23T10:24:24-03:00 HIT method=POST GET={"data_id":"143197629342","type":"payment"}
+2026-01-23T10:24:24-03:00 RAW={"action":"payment.created","api_version":"v1","data":{"id":"143197629342"},"date_created":"2026-01-23T13:24:23Z","id":128340760865,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-23T10:24:24-03:00 paymentId=143197629342
+2026-01-23T10:24:24-03:00 ERROR: access token missing
+2026-01-23T10:24:51-03:00 HIT method=POST GET={"id":"143197629342","topic":"payment"}
+2026-01-23T10:24:51-03:00 RAW={"resource":"143197629342","topic":"payment"}
+2026-01-23T10:24:51-03:00 paymentId=143197629342
+2026-01-23T10:24:51-03:00 ERROR: access token missing
+2026-01-23T10:24:51-03:00 HIT method=POST GET={"data_id":"143197629342","type":"payment"}
+2026-01-23T10:24:51-03:00 RAW={"action":"payment.updated","api_version":"v1","data":{"id":"143197629342"},"date_created":"2026-01-23T13:24:23Z","id":128340817281,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-23T10:24:51-03:00 paymentId=143197629342
+2026-01-23T10:24:51-03:00 ERROR: access token missing
+2026-01-23T10:50:59-03:00 HIT method=POST GET={"data_id":"143197938362","type":"payment"}
+2026-01-23T10:50:59-03:00 RAW={"action":"payment.updated","api_version":"v1","data":{"id":"143197938362"},"date_created":"2026-01-23T13:15:44Z","id":128453128384,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-23T10:50:59-03:00 paymentId=143197938362
+2026-01-23T10:50:59-03:00 ERROR: access token missing
+2026-01-23T10:50:59-03:00 HIT method=POST GET={"id":"143197938362","topic":"payment"}
+2026-01-23T10:50:59-03:00 RAW={"resource":"143197938362","topic":"payment"}
+2026-01-23T10:50:59-03:00 paymentId=143197938362
+2026-01-23T10:50:59-03:00 ERROR: access token missing
+2026-01-23T10:51:04-03:00 HIT method=POST GET={"id":"143197938362","topic":"payment"}
+2026-01-23T10:51:04-03:00 RAW={"resource":"143197938362","topic":"payment"}
+2026-01-23T10:51:04-03:00 paymentId=143197938362
+2026-01-23T10:51:04-03:00 ERROR: access token missing
+2026-01-23T10:51:05-03:00 HIT method=POST GET={"data_id":"143197938362","type":"payment"}
+2026-01-23T10:51:05-03:00 RAW={"action":"payment.updated","api_version":"v1","data":{"id":"143197938362"},"date_created":"2026-01-23T13:15:44Z","id":128453126586,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-23T10:51:05-03:00 paymentId=143197938362
+2026-01-23T10:51:05-03:00 ERROR: access token missing
+2026-01-23T10:53:01-03:00 HIT method=POST GET={"id":"143202514418","topic":"payment"}
+2026-01-23T10:53:01-03:00 RAW={"resource":"143202514418","topic":"payment"}
+2026-01-23T10:53:01-03:00 EVENT type= action= topic=payment
+2026-01-23T10:53:01-03:00 paymentId=143202514418
+2026-01-23T10:53:01-03:00 ERROR: access token missing
+2026-01-23T10:53:01-03:00 HIT method=POST GET={"data_id":"143202514418","type":"payment"}
+2026-01-23T10:53:01-03:00 RAW={"action":"payment.created","api_version":"v1","data":{"id":"143202514418"},"date_created":"2026-01-23T13:53:00Z","id":128453144566,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-23T10:53:01-03:00 EVENT type=payment action=payment.created topic=
+2026-01-23T10:53:01-03:00 paymentId=143202514418
+2026-01-23T10:53:01-03:00 ERROR: access token missing
+2026-01-23T10:53:29-03:00 HIT method=POST GET={"data_id":"143202514418","type":"payment"}
+2026-01-23T10:53:29-03:00 RAW={"action":"payment.updated","api_version":"v1","data":{"id":"143202514418"},"date_created":"2026-01-23T13:53:00Z","id":128453170950,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-23T10:53:29-03:00 EVENT type=payment action=payment.updated topic=
+2026-01-23T10:53:29-03:00 paymentId=143202514418
+2026-01-23T10:53:29-03:00 ERROR: access token missing
+2026-01-23T10:53:29-03:00 HIT method=POST GET={"id":"143202514418","topic":"payment"}
+2026-01-23T10:53:29-03:00 RAW={"resource":"143202514418","topic":"payment"}
+2026-01-23T10:53:29-03:00 EVENT type= action= topic=payment
+2026-01-23T10:53:29-03:00 paymentId=143202514418
+2026-01-23T10:53:29-03:00 ERROR: access token missing
+2026-01-23T14:26:42-03:00 HIT method=POST GET={"data_id":"142559088307","type":"payment"}
+2026-01-23T14:26:42-03:00 RAW={"action":"payment.created","api_version":"v1","data":{"id":"142559088307"},"date_created":"2026-01-23T17:26:41Z","id":128458574910,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-23T14:26:42-03:00 EVENT type=payment action=payment.created topic=
+2026-01-23T14:26:42-03:00 paymentId=142559088307
+2026-01-23T14:26:42-03:00 ERROR: access token missing
+2026-01-23T14:26:42-03:00 HIT method=POST GET={"id":"142559088307","topic":"payment"}
+2026-01-23T14:26:42-03:00 RAW={"resource":"142559088307","topic":"payment"}
+2026-01-23T14:26:42-03:00 EVENT type= action= topic=payment
+2026-01-23T14:26:42-03:00 paymentId=142559088307
+2026-01-23T14:26:42-03:00 ERROR: access token missing
+2026-01-23T14:27:05-03:00 HIT method=POST GET={"data_id":"142559088307","type":"payment"}
+2026-01-23T14:27:05-03:00 RAW={"action":"payment.updated","api_version":"v1","data":{"id":"142559088307"},"date_created":"2026-01-23T17:26:41Z","id":128346827719,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-23T14:27:05-03:00 EVENT type=payment action=payment.updated topic=
+2026-01-23T14:27:05-03:00 paymentId=142559088307
+2026-01-23T14:27:05-03:00 ERROR: access token missing
+2026-01-23T14:27:06-03:00 HIT method=POST GET={"id":"142559088307","topic":"payment"}
+2026-01-23T14:27:06-03:00 RAW={"resource":"142559088307","topic":"payment"}
+2026-01-23T14:27:06-03:00 EVENT type= action= topic=payment
+2026-01-23T14:27:06-03:00 paymentId=142559088307
+2026-01-23T14:27:06-03:00 ERROR: access token missing
+2026-01-23T14:39:01-03:00 HIT method=POST GET={"data_id":"142557995963","type":"payment"}
+2026-01-23T14:39:01-03:00 RAW={"action":"payment.created","api_version":"v1","data":{"id":"142557995963"},"date_created":"2026-01-23T17:39:00Z","id":128458825854,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-23T14:39:01-03:00 EVENT type=payment action=payment.created topic=
+2026-01-23T14:39:01-03:00 paymentId=142557995963
+2026-01-23T14:39:01-03:00 ERROR: access token missing
+2026-01-23T14:39:01-03:00 HIT method=POST GET={"id":"142557995963","topic":"payment"}
+2026-01-23T14:39:01-03:00 RAW={"resource":"142557995963","topic":"payment"}
+2026-01-23T14:39:01-03:00 EVENT type= action= topic=payment
+2026-01-23T14:39:01-03:00 paymentId=142557995963
+2026-01-23T14:39:01-03:00 ERROR: access token missing
+2026-01-23T14:39:16-03:00 HIT method=POST GET={"id":"142557995963","topic":"payment"}
+2026-01-23T14:39:16-03:00 RAW={"resource":"142557995963","topic":"payment"}
+2026-01-23T14:39:16-03:00 EVENT type= action= topic=payment
+2026-01-23T14:39:16-03:00 paymentId=142557995963
+2026-01-23T14:39:16-03:00 ERROR: access token missing
+2026-01-23T14:39:16-03:00 HIT method=POST GET={"data_id":"142557995963","type":"payment"}
+2026-01-23T14:39:16-03:00 RAW={"action":"payment.updated","api_version":"v1","data":{"id":"142557995963"},"date_created":"2026-01-23T17:39:00Z","id":128458931268,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-23T14:39:16-03:00 EVENT type=payment action=payment.updated topic=
+2026-01-23T14:39:16-03:00 paymentId=142557995963
+2026-01-23T14:39:16-03:00 ERROR: access token missing
+2026-01-23T14:39:23-03:00 HIT method=POST GET={"data_id":"142557995963","type":"payment"}
+2026-01-23T14:39:23-03:00 RAW={"action":"payment.updated","api_version":"v1","data":{"id":"142557995963"},"date_created":"2026-01-23T17:39:00Z","id":128458933310,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-23T14:39:23-03:00 EVENT type=payment action=payment.updated topic=
+2026-01-23T14:39:23-03:00 paymentId=142557995963
+2026-01-23T14:39:23-03:00 ERROR: access token missing
+2026-01-23T14:39:23-03:00 HIT method=POST GET={"id":"142557995963","topic":"payment"}
+2026-01-23T14:39:23-03:00 RAW={"resource":"142557995963","topic":"payment"}
+2026-01-23T14:39:23-03:00 EVENT type= action= topic=payment
+2026-01-23T14:39:23-03:00 paymentId=142557995963
+2026-01-23T14:39:23-03:00 ERROR: access token missing
+2026-01-23T15:00:53-03:00 HIT method=GET GET={"id":"143202514418","topic":"payment"}
+2026-01-23T15:00:53-03:00 RAW=[empty]
+2026-01-23T15:00:53-03:00 EVENT type= action= topic=payment
+2026-01-23T15:00:53-03:00 paymentId=143202514418
+2026-01-23T15:00:53-03:00 ERROR: access token missing
+2026-01-23T15:15:15-03:00 HIT method=GET GET={"id":"143202514418","topic":"payment"}
+2026-01-23T15:15:15-03:00 RAW=[empty]
+2026-01-23T15:15:15-03:00 EVENT type= action= topic=payment
+2026-01-23T15:15:15-03:00 paymentId=143202514418
+2026-01-23T15:15:15-03:00 EX: Call to undefined function mp_fetch_payment()
+2026-01-23T15:15:16-03:00 HIT method=GET GET={"id":"143202514418","topic":"payment"}
+2026-01-23T15:15:16-03:00 RAW=[empty]
+2026-01-23T15:15:16-03:00 EVENT type= action= topic=payment
+2026-01-23T15:15:16-03:00 paymentId=143202514418
+2026-01-23T15:15:16-03:00 EX: Call to undefined function mp_fetch_payment()
+2026-01-23T18:21:41+00:00 EX: Unclosed '{' on line 73
+2026-01-23T18:21:42+00:00 EX: Unclosed '{' on line 73
+2026-01-23T18:21:42+00:00 EX: Unclosed '{' on line 73
+2026-01-23T18:21:42+00:00 EX: Unclosed '{' on line 73
+2026-01-23T18:21:45+00:00 EX: Unclosed '{' on line 73
+2026-01-23T18:21:45+00:00 EX: Unclosed '{' on line 73
+2026-01-23T18:21:45+00:00 EX: Unclosed '{' on line 73
+2026-01-23T18:25:58+00:00 EX: Unclosed '{' on line 73
+2026-01-23T18:25:59+00:00 EX: Unclosed '{' on line 73
+2026-01-23T18:25:59+00:00 EX: Unclosed '{' on line 73
+2026-01-23T18:25:59+00:00 EX: Unclosed '{' on line 73
+2026-01-23T18:25:59+00:00 EX: Unclosed '{' on line 73
+2026-01-23T18:26:35+00:00 EX: Unclosed '{' on line 67
+2026-01-23T18:26:36+00:00 EX: Unclosed '{' on line 67
+2026-01-23T18:26:36+00:00 EX: Unclosed '{' on line 67
+2026-01-23T18:27:43+00:00 EX: Unclosed '{' on line 70
+2026-01-23T18:27:44+00:00 EX: Unclosed '{' on line 70
+2026-01-23T18:27:44+00:00 EX: Unclosed '{' on line 70
+2026-01-23T18:27:44+00:00 EX: Unclosed '{' on line 70
+2026-01-23T18:27:44+00:00 EX: Unclosed '{' on line 70
+2026-01-23T15:35:48-03:00 HIT method=GET GET={"id":"143202514418","topic":"payment"}
+2026-01-23T15:35:48-03:00 RAW=[empty]
+2026-01-23T15:35:48-03:00 EVENT type= action= topic=payment
+2026-01-23T15:35:48-03:00 paymentId=143202514418
+2026-01-23T15:35:49-03:00 EX: MP API 401: Must provide your access_token to proceed
+2026-01-23T15:35:51-03:00 HIT method=GET GET={"id":"143202514418","topic":"payment"}
+2026-01-23T15:35:51-03:00 RAW=[empty]
+2026-01-23T15:35:51-03:00 EVENT type= action= topic=payment
+2026-01-23T15:35:51-03:00 paymentId=143202514418
+2026-01-23T15:35:51-03:00 EX: MP API 401: Must provide your access_token to proceed
+2026-01-23T15:36:20-03:00 HIT method=GET GET={"id":"143202514418","topic":"payment"}
+2026-01-23T15:36:20-03:00 RAW=[empty]
+2026-01-23T15:36:20-03:00 EVENT type= action= topic=payment
+2026-01-23T15:36:20-03:00 paymentId=143202514418
+2026-01-23T15:36:20-03:00 EX: MP API 401: Must provide your access_token to proceed
+2026-01-25T19:26:05+00:00 EX: Unclosed '{' on line 70
+2026-01-25T21:31:02+00:00 EX: Unclosed '{' on line 70
+2026-01-25T21:31:27+00:00 EX: Unclosed '{' on line 70
+2026-01-25T21:31:32+00:00 EX: Unclosed '{' on line 70
+2026-01-25T21:31:34+00:00 EX: Unclosed '{' on line 70
+2026-01-25T21:35:46+00:00 EX: Unclosed '{' on line 70
+2026-01-25T21:37:28+00:00 EX: Unclosed '{' on line 70
+2026-01-25T21:56:08+00:00 EX: Unclosed '{' on line 70
+2026-01-25T21:56:31+00:00 EX: Unclosed '{' on line 70
+2026-01-25T23:40:53+00:00 EX: Unclosed '{' on line 70
+2026-01-25T23:41:25+00:00 EX: Unclosed '{' on line 70
+2026-01-26T00:20:51+00:00 EX: Unclosed '{' on line 70
+2026-01-26T00:21:00+00:00 EX: Unclosed '{' on line 70
+2026-01-26T00:31:42+00:00 EX: Unclosed '{' on line 70
+2026-01-26T00:31:58+00:00 EX: Unclosed '{' on line 70
+2026-01-26T00:40:42+00:00 EX: Unclosed '{' on line 70
+2026-01-26T00:41:28+00:00 EX: Unclosed '{' on line 70
+2026-01-26T02:45:56+00:00 EX: Unclosed '{' on line 70
+2026-01-26T02:46:36+00:00 EX: Unclosed '{' on line 70
+2026-01-26T03:05:51+00:00 EX: Unclosed '{' on line 70
+2026-01-26T03:06:13+00:00 EX: Unclosed '{' on line 70
+2026-01-26T03:06:15+00:00 EX: Unclosed '{' on line 70
+2026-01-26T03:06:16+00:00 EX: Unclosed '{' on line 70
+2026-01-26T03:06:25+00:00 EX: Unclosed '{' on line 70
+2026-01-26T03:06:43+00:00 EX: Unclosed '{' on line 70
+2026-01-26T03:10:37+00:00 EX: Unclosed '{' on line 70
+2026-01-26T03:10:50+00:00 EX: Unclosed '{' on line 70
+2026-01-26T03:10:59+00:00 EX: Unclosed '{' on line 70
+2026-01-26T03:11:13+00:00 EX: Unclosed '{' on line 70
+2026-01-26T03:16:24+00:00 EX: Unclosed '{' on line 70
+2026-01-26T03:16:27+00:00 EX: Unclosed '{' on line 70
+2026-01-26T03:26:03+00:00 EX: Unclosed '{' on line 70
+2026-01-26T03:26:12+00:00 EX: Unclosed '{' on line 70
+2026-01-26T04:00:48+00:00 EX: Unclosed '{' on line 70
+2026-01-26T04:00:51+00:00 EX: Unclosed '{' on line 70
+2026-01-26T16:32:33+00:00 EX: Unclosed '{' on line 70
+2026-01-26T16:47:16+00:00 EX: ParseError | Unclosed '{' on line 70 | file=/home/u566100020/domains/amoramora.com.br/public_html/mercadopago/config.php line=116
+2026-01-26T13:47:52-03:00 HIT method=GET GET={"id":"143202514418","topic":"payment"}
+2026-01-26T13:47:52-03:00 RAW=[empty]
+2026-01-26T13:47:52-03:00 EVENT type= action= topic=payment
+2026-01-26T13:47:52-03:00 paymentId=143202514418
+2026-01-26T13:47:52-03:00 EX: TypeError | mp_fetch_payment(): Return value must be of type ?array, none returned | file=/home/u566100020/domains/amoramora.com.br/public_html/mercadopago/config.php line=115
+2026-01-26T13:52:08-03:00 HIT method=GET GET={"id":"143202514418","topic":"payment"}
+2026-01-26T13:52:08-03:00 RAW=[empty]
+2026-01-26T13:52:08-03:00 EVENT type= action= topic=payment
+2026-01-26T13:52:08-03:00 paymentId=143202514418
+2026-01-26T13:52:09-03:00 FETCHED status=approved ext=semcupom:342 meta={"venda_tipo":"semcupom","venda_id":342}
+2026-01-26T13:52:09-03:00 APPLY: venda=semcupom:342 status_mp=approved
+2026-01-26T13:52:09-03:00 APPLIED status=approved external_reference=semcupom:342
+2026-01-26T14:31:43-03:00 HIT method=POST GET={"id":"142917587041","topic":"payment"}
+2026-01-26T14:31:43-03:00 HIT method=POST GET={"data_id":"142917587041","type":"payment"}
+2026-01-26T14:31:43-03:00 RAW={"resource":"142917587041","topic":"payment"}
+2026-01-26T14:31:43-03:00 EVENT type= action= topic=payment
+2026-01-26T14:31:43-03:00 RAW={"action":"payment.created","api_version":"v1","data":{"id":"142917587041"},"date_created":"2026-01-26T17:31:42Z","id":128429242697,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-26T14:31:43-03:00 paymentId=142917587041
+2026-01-26T14:31:43-03:00 EVENT type=payment action=payment.created topic=
+2026-01-26T14:31:43-03:00 paymentId=142917587041
+2026-01-26T14:31:43-03:00 FETCHED status=pending ext=semcupom:346 meta={"venda_tipo":"semcupom","venda_id":346}
+2026-01-26T14:31:43-03:00 APPLY: venda=semcupom:346 status_mp=pending
+2026-01-26T14:31:43-03:00 APPLIED status=pending external_reference=semcupom:346
+2026-01-26T14:31:43-03:00 FETCHED status=pending ext=semcupom:346 meta={"venda_tipo":"semcupom","venda_id":346}
+2026-01-26T14:31:43-03:00 APPLY: venda=semcupom:346 status_mp=pending
+2026-01-26T14:31:43-03:00 APPLIED status=pending external_reference=semcupom:346
+2026-01-26T14:31:59-03:00 HIT method=POST GET={"data_id":"142917587041","type":"payment"}
+2026-01-26T14:31:59-03:00 RAW={"action":"payment.updated","api_version":"v1","data":{"id":"142917587041"},"date_created":"2026-01-26T17:31:42Z","id":128429308579,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-26T14:31:59-03:00 EVENT type=payment action=payment.updated topic=
+2026-01-26T14:31:59-03:00 paymentId=142917587041
+2026-01-26T14:31:59-03:00 HIT method=POST GET={"id":"142917587041","topic":"payment"}
+2026-01-26T14:31:59-03:00 RAW={"resource":"142917587041","topic":"payment"}
+2026-01-26T14:31:59-03:00 EVENT type= action= topic=payment
+2026-01-26T14:31:59-03:00 paymentId=142917587041
+2026-01-26T14:32:00-03:00 FETCHED status=approved ext=semcupom:346 meta={"venda_tipo":"semcupom","venda_id":346}
+2026-01-26T14:32:00-03:00 APPLY: venda=semcupom:346 status_mp=approved
+2026-01-26T14:32:00-03:00 APPLIED status=approved external_reference=semcupom:346
+2026-01-26T14:32:00-03:00 FETCHED status=approved ext=semcupom:346 meta={"venda_tipo":"semcupom","venda_id":346}
+2026-01-26T14:32:00-03:00 APPLY: venda=semcupom:346 status_mp=approved
+2026-01-26T14:32:00-03:00 APPLIED status=approved external_reference=semcupom:346
+2026-01-26T14:32:02-03:00 HIT method=POST GET={"id":"142917587041","topic":"payment"}
+2026-01-26T14:32:02-03:00 RAW={"resource":"142917587041","topic":"payment"}
+2026-01-26T14:32:02-03:00 EVENT type= action= topic=payment
+2026-01-26T14:32:02-03:00 paymentId=142917587041
+2026-01-26T14:32:02-03:00 HIT method=POST GET={"data_id":"142917587041","type":"payment"}
+2026-01-26T14:32:02-03:00 RAW={"action":"payment.updated","api_version":"v1","data":{"id":"142917587041"},"date_created":"2026-01-26T17:31:42Z","id":128429275661,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-26T14:32:02-03:00 EVENT type=payment action=payment.updated topic=
+2026-01-26T14:32:02-03:00 paymentId=142917587041
+2026-01-26T14:32:02-03:00 FETCHED status=approved ext=semcupom:346 meta={"venda_tipo":"semcupom","venda_id":346}
+2026-01-26T14:32:02-03:00 APPLY: venda=semcupom:346 status_mp=approved
+2026-01-26T14:32:02-03:00 APPLIED status=approved external_reference=semcupom:346
+2026-01-26T14:32:02-03:00 FETCHED status=approved ext=semcupom:346 meta={"venda_tipo":"semcupom","venda_id":346}
+2026-01-26T14:32:02-03:00 APPLY: venda=semcupom:346 status_mp=approved
+2026-01-26T14:32:02-03:00 APPLIED status=approved external_reference=semcupom:346
+2026-01-26T14:32:57-03:00 HIT method=POST GET={"data_id":"143592163472","type":"payment"}
+2026-01-26T14:32:57-03:00 RAW={"action":"payment.created","api_version":"v1","data":{"id":"143592163472"},"date_created":"2026-01-26T17:32:57Z","id":128429223501,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-26T14:32:57-03:00 EVENT type=payment action=payment.created topic=
+2026-01-26T14:32:57-03:00 paymentId=143592163472
+2026-01-26T14:32:57-03:00 HIT method=POST GET={"id":"143592163472","topic":"payment"}
+2026-01-26T14:32:57-03:00 RAW={"resource":"143592163472","topic":"payment"}
+2026-01-26T14:32:57-03:00 EVENT type= action= topic=payment
+2026-01-26T14:32:57-03:00 paymentId=143592163472
+2026-01-26T14:32:58-03:00 FETCHED status=pending ext=semcupom:347 meta={"venda_tipo":"semcupom","venda_id":347}
+2026-01-26T14:32:58-03:00 APPLY: venda=semcupom:347 status_mp=pending
+2026-01-26T14:32:58-03:00 APPLIED status=pending external_reference=semcupom:347
+2026-01-26T14:32:58-03:00 FETCHED status=pending ext=semcupom:347 meta={"venda_tipo":"semcupom","venda_id":347}
+2026-01-26T14:32:58-03:00 APPLY: venda=semcupom:347 status_mp=pending
+2026-01-26T14:32:58-03:00 APPLIED status=pending external_reference=semcupom:347
+2026-01-26T14:33:16-03:00 HIT method=POST GET={"data_id":"143592163472","type":"payment"}
+2026-01-26T14:33:16-03:00 RAW={"action":"payment.updated","api_version":"v1","data":{"id":"143592163472"},"date_created":"2026-01-26T17:32:57Z","id":128541666726,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-26T14:33:16-03:00 EVENT type=payment action=payment.updated topic=
+2026-01-26T14:33:16-03:00 paymentId=143592163472
+2026-01-26T14:33:16-03:00 HIT method=POST GET={"id":"143592163472","topic":"payment"}
+2026-01-26T14:33:16-03:00 RAW={"resource":"143592163472","topic":"payment"}
+2026-01-26T14:33:16-03:00 EVENT type= action= topic=payment
+2026-01-26T14:33:16-03:00 paymentId=143592163472
+2026-01-26T14:33:16-03:00 FETCHED status=approved ext=semcupom:347 meta={"venda_tipo":"semcupom","venda_id":347}
+2026-01-26T14:33:16-03:00 APPLY: venda=semcupom:347 status_mp=approved
+2026-01-26T14:33:16-03:00 APPLIED status=approved external_reference=semcupom:347
+2026-01-26T14:33:17-03:00 FETCHED status=approved ext=semcupom:347 meta={"venda_tipo":"semcupom","venda_id":347}
+2026-01-26T14:33:17-03:00 APPLY: venda=semcupom:347 status_mp=approved
+2026-01-26T14:33:17-03:00 APPLIED status=approved external_reference=semcupom:347
+2026-01-26T14:35:16-03:00 HIT method=POST GET={"id":"143592087784","topic":"payment"}
+2026-01-26T14:35:16-03:00 RAW={"resource":"143592087784","topic":"payment"}
+2026-01-26T14:35:16-03:00 EVENT type= action= topic=payment
+2026-01-26T14:35:16-03:00 paymentId=143592087784
+2026-01-26T14:35:16-03:00 HIT method=POST GET={"data_id":"143592087784","type":"payment"}
+2026-01-26T14:35:16-03:00 RAW={"action":"payment.created","api_version":"v1","data":{"id":"143592087784"},"date_created":"2026-01-26T17:35:16Z","id":128541680678,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-26T14:35:16-03:00 EVENT type=payment action=payment.created topic=
+2026-01-26T14:35:16-03:00 paymentId=143592087784
+2026-01-26T14:35:17-03:00 FETCHED status=pending ext=cupom:173 meta={"venda_tipo":"cupom","venda_id":173}
+2026-01-26T14:35:17-03:00 APPLY: venda=cupom:173 status_mp=pending
+2026-01-26T14:35:17-03:00 APPLIED status=pending external_reference=cupom:173
+2026-01-26T14:35:17-03:00 FETCHED status=pending ext=cupom:173 meta={"venda_tipo":"cupom","venda_id":173}
+2026-01-26T14:35:17-03:00 APPLY: venda=cupom:173 status_mp=pending
+2026-01-26T14:35:17-03:00 APPLIED status=pending external_reference=cupom:173
+2026-01-26T14:35:32-03:00 HIT method=POST GET={"data_id":"143592087784","type":"payment"}
+2026-01-26T14:35:32-03:00 RAW={"action":"payment.updated","api_version":"v1","data":{"id":"143592087784"},"date_created":"2026-01-26T17:35:16Z","id":128541699690,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-26T14:35:32-03:00 EVENT type=payment action=payment.updated topic=
+2026-01-26T14:35:32-03:00 paymentId=143592087784
+2026-01-26T14:35:32-03:00 HIT method=POST GET={"id":"143592087784","topic":"payment"}
+2026-01-26T14:35:32-03:00 RAW={"resource":"143592087784","topic":"payment"}
+2026-01-26T14:35:32-03:00 EVENT type= action= topic=payment
+2026-01-26T14:35:32-03:00 paymentId=143592087784
+2026-01-26T14:35:32-03:00 FETCHED status=approved ext=cupom:173 meta={"venda_tipo":"cupom","venda_id":173}
+2026-01-26T14:35:32-03:00 APPLY: venda=cupom:173 status_mp=approved
+2026-01-26T14:35:32-03:00 APPLIED status=approved external_reference=cupom:173
+2026-01-26T14:35:32-03:00 FETCHED status=approved ext=cupom:173 meta={"venda_tipo":"cupom","venda_id":173}
+2026-01-26T14:35:32-03:00 APPLY: venda=cupom:173 status_mp=approved
+2026-01-26T14:35:32-03:00 APPLIED status=approved external_reference=cupom:173
+2026-01-26T16:37:38-03:00 HIT method=POST GET={"data_id":"142930355183","type":"payment"}
+2026-01-26T16:37:38-03:00 HIT method=POST GET={"id":"142930355183","topic":"payment"}
+2026-01-26T16:37:38-03:00 RAW={"resource":"142930355183","topic":"payment"}
+2026-01-26T16:37:38-03:00 RAW={"action":"payment.created","api_version":"v1","data":{"id":"142930355183"},"date_created":"2026-01-26T19:37:37Z","id":128544629222,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-26T16:37:38-03:00 EVENT type= action= topic=payment
+2026-01-26T16:37:38-03:00 EVENT type=payment action=payment.created topic=
+2026-01-26T16:37:38-03:00 paymentId=142930355183
+2026-01-26T16:37:38-03:00 paymentId=142930355183
+2026-01-26T16:37:38-03:00 FETCHED status=pending ext=semcupom:348 meta={"venda_tipo":"semcupom","venda_id":348}
+2026-01-26T16:37:38-03:00 APPLY: venda=semcupom:348 status_mp=pending
+2026-01-26T16:37:38-03:00 APPLIED status=pending external_reference=semcupom:348
+2026-01-26T16:37:38-03:00 FETCHED status=pending ext=semcupom:348 meta={"venda_tipo":"semcupom","venda_id":348}
+2026-01-26T16:37:38-03:00 APPLY: venda=semcupom:348 status_mp=pending
+2026-01-26T16:37:38-03:00 APPLIED status=pending external_reference=semcupom:348
+2026-01-26T16:38:05-03:00 HIT method=POST GET={"data_id":"142930355183","type":"payment"}
+2026-01-26T16:38:05-03:00 RAW={"action":"payment.updated","api_version":"v1","data":{"id":"142930355183"},"date_created":"2026-01-26T19:37:37Z","id":128432353055,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-26T16:38:05-03:00 EVENT type=payment action=payment.updated topic=
+2026-01-26T16:38:05-03:00 paymentId=142930355183
+2026-01-26T16:38:05-03:00 HIT method=POST GET={"id":"142930355183","topic":"payment"}
+2026-01-26T16:38:05-03:00 RAW={"resource":"142930355183","topic":"payment"}
+2026-01-26T16:38:05-03:00 EVENT type= action= topic=payment
+2026-01-26T16:38:05-03:00 paymentId=142930355183
+2026-01-26T16:38:05-03:00 FETCHED status=approved ext=semcupom:348 meta={"venda_tipo":"semcupom","venda_id":348}
+2026-01-26T16:38:05-03:00 APPLY: venda=semcupom:348 status_mp=approved
+2026-01-26T16:38:05-03:00 APPLIED status=approved external_reference=semcupom:348
+2026-01-26T16:38:05-03:00 FETCHED status=approved ext=semcupom:348 meta={"venda_tipo":"semcupom","venda_id":348}
+2026-01-26T16:38:05-03:00 APPLY: venda=semcupom:348 status_mp=approved
+2026-01-26T16:38:05-03:00 APPLIED status=approved external_reference=semcupom:348
+2026-01-26T16:38:10-03:00 HIT method=POST GET={"id":"142930355183","topic":"payment"}
+2026-01-26T16:38:10-03:00 RAW={"resource":"142930355183","topic":"payment"}
+2026-01-26T16:38:10-03:00 EVENT type= action= topic=payment
+2026-01-26T16:38:10-03:00 paymentId=142930355183
+2026-01-26T16:38:10-03:00 HIT method=POST GET={"data_id":"142930355183","type":"payment"}
+2026-01-26T16:38:10-03:00 RAW={"action":"payment.updated","api_version":"v1","data":{"id":"142930355183"},"date_created":"2026-01-26T19:37:37Z","id":128544730616,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-26T16:38:10-03:00 EVENT type=payment action=payment.updated topic=
+2026-01-26T16:38:10-03:00 paymentId=142930355183
+2026-01-26T16:38:10-03:00 FETCHED status=approved ext=semcupom:348 meta={"venda_tipo":"semcupom","venda_id":348}
+2026-01-26T16:38:10-03:00 APPLY: venda=semcupom:348 status_mp=approved
+2026-01-26T16:38:10-03:00 APPLIED status=approved external_reference=semcupom:348
+2026-01-26T16:38:10-03:00 FETCHED status=approved ext=semcupom:348 meta={"venda_tipo":"semcupom","venda_id":348}
+2026-01-26T16:38:10-03:00 APPLY: venda=semcupom:348 status_mp=approved
+2026-01-26T16:38:10-03:00 APPLIED status=approved external_reference=semcupom:348
+2026-01-29T16:30:40-03:00 HIT method=POST GET={"data_id":"142632248648","type":"payment"}
+2026-01-29T16:30:40-03:00 RAW={"action":"payment.updated","api_version":"v1","data":{"id":"142632248648"},"date_created":"2026-01-19T11:40:14Z","id":128628949442,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-01-29T16:30:40-03:00 EVENT type=payment action=payment.updated topic=
+2026-01-29T16:30:40-03:00 paymentId=142632248648
+2026-01-29T16:30:41-03:00 FETCHED status=cancelled ext=semcupom:306 meta={"venda_tipo":"semcupom","venda_id":306}
+2026-01-29T16:30:41-03:00 APPLY: venda=semcupom:306 status_mp=cancelled
+2026-01-29T16:30:41-03:00 APPLIED status=cancelled external_reference=semcupom:306
+2026-02-04T08:26:59-03:00 HIT method=POST GET={"id":"144072182555","topic":"payment"}
+2026-02-04T08:26:59-03:00 RAW={"resource":"144072182555","topic":"payment"}
+2026-02-04T08:26:59-03:00 EVENT type= action= topic=payment
+2026-02-04T08:26:59-03:00 paymentId=144072182555
+2026-02-04T08:26:59-03:00 HIT method=POST GET={"data_id":"144072182555","type":"payment"}
+2026-02-04T08:26:59-03:00 RAW={"action":"payment.created","api_version":"v1","data":{"id":"144072182555"},"date_created":"2026-02-04T11:26:59Z","id":128794840586,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-02-04T08:26:59-03:00 EVENT type=payment action=payment.created topic=
+2026-02-04T08:26:59-03:00 paymentId=144072182555
+2026-02-04T08:27:00-03:00 FETCHED status=pending ext=semcupom:353 meta={"venda_tipo":"semcupom","venda_id":353}
+2026-02-04T08:27:00-03:00 APPLY: venda=semcupom:353 status_mp=pending
+2026-02-04T08:27:00-03:00 APPLIED status=pending external_reference=semcupom:353
+2026-02-04T08:27:00-03:00 FETCHED status=pending ext=semcupom:353 meta={"venda_tipo":"semcupom","venda_id":353}
+2026-02-04T08:27:00-03:00 APPLY: venda=semcupom:353 status_mp=pending
+2026-02-04T08:27:00-03:00 APPLIED status=pending external_reference=semcupom:353
+2026-02-04T09:01:28-03:00 HIT method=POST GET={"data_id":"144072182555","type":"payment"}
+2026-02-04T09:01:28-03:00 HIT method=POST GET={"id":"144072182555","topic":"payment"}
+2026-02-04T09:01:28-03:00 RAW={"action":"payment.updated","api_version":"v1","data":{"id":"144072182555"},"date_created":"2026-02-04T11:26:59Z","id":128795453862,"live_mode":true,"type":"payment","user_id":"194484818"}
+2026-02-04T09:01:28-03:00 RAW={"resource":"144072182555","topic":"payment"}
+2026-02-04T09:01:28-03:00 EVENT type= action= topic=payment
+2026-02-04T09:01:28-03:00 EVENT type=payment action=payment.updated topic=
+2026-02-04T09:01:28-03:00 paymentId=144072182555
+2026-02-04T09:01:28-03:00 paymentId=144072182555
+2026-02-04T09:01:28-03:00 FETCHED status=cancelled ext=semcupom:353 meta={"venda_tipo":"semcupom","venda_id":353}
+2026-02-04T09:01:28-03:00 FETCHED status=cancelled ext=semcupom:353 meta={"venda_tipo":"semcupom","venda_id":353}
+2026-02-04T09:01:28-03:00 APPLY: venda=semcupom:353 status_mp=cancelled
+2026-02-04T09:01:28-03:00 APPLIED status=cancelled external_reference=semcupom:353
+2026-02-04T09:01:28-03:00 APPLY: venda=semcupom:353 status_mp=cancelled
+2026-02-04T09:01:28-03:00 APPLIED status=cancelled external_reference=semcupom:353

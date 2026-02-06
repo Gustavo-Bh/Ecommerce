@@ -1,0 +1,13 @@
+[2025-10-28 19:51:19] helper=ok vapid=ok file=send-push.php
+[2025-10-28 19:51:19] subs_encontradas=3
+[2025-10-28 19:51:20] fail endpoint=https://fcm.googleapis.com/fcm/send/eshZlCFhMJ8:APA91bEsTuxDprX7hVTtgR0k-qUoBbYi96QBjAqIixH2jgMGF6hYy0NbCfDiNRmkF15sFRJQwOAXBwNaUh5HGif1-RsevW0beSMKItB2ics1GGJuWitjYrI-mxMrM5Rjhz-iL2D-f0af reason=Client error: `POST https://fcm.googleapis.com/fcm/send/eshZlCFhMJ8:APA91bEsTuxDprX7hVTtgR0k-qUoBbYi96QBjAqIixH2jgMGF6hYy0NbCfDiNRmkF15sFRJQwOAXBwNaUh5HGif1-RsevW0beSMKItB2ics1GGJuWitjYrI-mxMrM5Rjhz-iL2D-f0af` resulted in a `410 Gone` response:
+push subscription has unsubscribed or expired.
+
+
+[2025-10-28 19:51:20] resultado ok=2 fail=1 removidos=1
+[2025-10-29 18:14:21] helper=ok vapid=ok file=send-push.php
+[2025-10-29 18:14:21] subs_encontradas=2
+[2025-10-29 18:14:21] resultado ok=2 fail=0 removidos=0
+[2025-10-29 18:15:27] helper=ok vapid=ok file=send-push.php
+[2025-10-29 18:15:27] subs_encontradas=4
+[2025-10-29 18:15:28] resultado ok=4 fail=0 removidos=0

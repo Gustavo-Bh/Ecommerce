@@ -1,0 +1,5 @@
+[2025-09-15T17:24:47-03:00] POST /v1/payments
+PAYLOAD: {"transaction_amount":10,"description":"Pedido #81171868","payment_method_id":"pix","payer":{"identification":{"type":"CPF","number":"19119119100"}},"date_of_expiration":"2025-09-15T17:54:46.923-03:00","external_reference":"semcupom:81171868","metadata":{"venda_tipo":"semcupom","venda_id":81171868},"notification_url":"https://amoramora.com.br/mercadopago/webhook.php"}
+HTTP: 400
+RESP: {"message":"Params Error","error":"bad_request","status":400,"cause":[{"code":1,"description":"Params Error","data":"15-09-2025T20:24:47UTC;d248da50-6478-48ca-85f8-df1611cc8f7b"}]}
+
